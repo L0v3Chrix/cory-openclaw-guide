@@ -16,7 +16,7 @@
 
 ## Family
 
-- **Wife:** Emily Harding — AI video creator, top Sora creator/influencer (pivoting post-Sora shutdown)
+- **Wife:** Emily Handren (@emilyhandren) — top Sora creator (nostalgia/feel-good AI videos, AI music, talk show/news reporter style content). Pivoting post-Sora shutdown March 2026.
 - [Add other family members relevant to how you work]
 
 ## Businesses & Projects

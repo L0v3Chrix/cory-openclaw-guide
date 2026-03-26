@@ -267,7 +267,7 @@ Paste this template and fill it in:
 - **What to call me:** Cory
 - **Business:** The 24/7 Entrepreneur
 - **Role:** Serial entrepreneur, online business consultant, content creator
-- **Wife:** Emily Harding (AI video creator, top Sora creator/influencer)
+- **Wife:** Emily Handren (AI video creator, top Sora creator — nostalgia/feel-good videos, AI music, news reporter/talk show host style content | [@emilyhandren](https://www.youtube.com/channel/UCpQoZfZv3eykSyGIEcTAyww) on YT/IG/TikTok)
 - **Timezone:** [your timezone]
 
 ## Working Style
@@ -517,11 +517,13 @@ Codex will write the code, you can run it. ✅
 
 ---
 
-## 14. The Emily Harding Pivot Workflow
+## 14. The Emily Handren Pivot Workflow
 
-Emily was one of the top Sora creators. OpenAI just killed Sora. That's a gut punch — and an opportunity.
+Emily Handren (@emilyhandren) is one of the top Sora creators — a Jersey girl in Florida known for nostalgia-focused feel-good videos, AI music, and talk show / news reporter-style AI content. She joined in October 2025 and built a real audience fast.
 
-**The situation:** A built audience, proven creative skills, and a following that trusts her AI content take. Platform gone. What now?
+OpenAI just killed Sora. That's a gut punch — and an opportunity.
+
+**The situation:** Emily has a distinct style (nostalgia, humor, feel-good energy, AI music), a built audience that trusts her taste, and a brand identity tied to Sora. Platform gone. What now?
 
 **Here's how your agent can help Emily pivot fast:**
 
